@@ -1,0 +1,30 @@
+maltese dog
+maltese terrier
+poodle
+toy poodle
+miniature poodle
+standard poodle
+german shepherd
+labrador retriever
+golden retriever
+bulldog
+french bulldog
+beagle
+rottweiler
+yorkshire terrier
+dachshund
+boxer
+siberian husky
+pomeranian
+great dane
+doberman
+chihuahua
+shih tzu
+pug
+border collie
+sheltie
+australian shepherd
+cocker spaniel
+english setter
+irish setter
+boston bull
